@@ -1,0 +1,16 @@
+# Pastas de dependências e pacotes
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Saídas de compilação / executáveis locais
+dist/
+build/
+*.spec
+
+# Arquivos temporários do sistema operacional
+Thumbs.db
+.DS_Store
